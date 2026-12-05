@@ -1,0 +1,20 @@
+{
+  "name": "pyorbital",
+  "package": "pyorbital",
+  "version": "1.0.0",
+  "title": "مكتبة pyorbital — مكتبة pyorbital للغة APL للغة APL",
+  "description": "مكتبة pyorbital للغة APL. كلمات عربية للغة APL تلف حزمة pyorbital.",
+  "entry": "pyorbital_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyorbital"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyorbital"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyorbital"
+}
