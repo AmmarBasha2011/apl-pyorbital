@@ -3,7 +3,7 @@
  "package": "pyorbital",
  "version": "1.0.0",
  "title": "مكتبة pyorbital للغة APL",
- "description": "مكتبة pyorbital للغة APL. كلمات عربية للغة APL تلف حزمة pyorbital.",
+ "description": "حساب مرور الأقمار الصناعية بأسماء عربية: المدارات والزوايا والموقع.",
  "entry": "pyorbital_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
